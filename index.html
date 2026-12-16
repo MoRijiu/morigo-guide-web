@@ -27,6 +27,16 @@
     <meta name="apple-mobile-web-app-title" content="MoriGo" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
     <title>MoriGo - 去发现，去抵达</title>
+    <script>
+      // Umami 访问统计：仅生产域名加载，测试/本地环境不计数
+      if (location.hostname === 'go.morijiu.cn') {
+        var s = document.createElement('script')
+        s.defer = true
+        s.src = 'https://umami.morijiu.cn/script.js'
+        s.setAttribute('data-website-id', '26441733-3f16-4aef-bb62-4f57724d7265')
+        document.head.appendChild(s)
+      }
+    </script>
   </head>
   <body>
     <div id="app"></div>
